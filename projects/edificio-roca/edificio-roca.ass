@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 1
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H000000FF,&H00000000,&HAA000000,-1,0,0,0,100,100,1.5,0,3,0,0,8,60,60,1040,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+
+Dialogue: 0,0:00:00.40,0:00:01.27,Cap,,0,0,0,,El error que
+Dialogue: 0,0:00:01.31,0:00:02.19,Cap,,0,0,0,,cometimos en el
+Dialogue: 0,0:00:02.23,0:00:03.11,Cap,,0,0,0,,{\c&H0000CC&\b1}Edificio{\c&HFFFFFF&\b0} {\c&H0000CC&\b1}Roca{\c&HFFFFFF&\b0} fue
+Dialogue: 0,0:00:03.15,0:00:04.03,Cap,,0,0,0,,pensar que los
+Dialogue: 0,0:00:04.07,0:00:04.94,Cap,,0,0,0,,que veíamos adentro
+Dialogue: 0,0:00:04.98,0:00:07.64,Cap,,0,0,0,,eran {\c&H0000CC&\b1}fantasmas.{\c&HFFFFFF&\b0} El
+Dialogue: 0,0:00:07.68,0:00:11.48,Cap,,0,0,0,,{\c&H0000CC&\b1}Edificio{\c&HFFFFFF&\b0} {\c&H0000CC&\b1}Roca{\c&HFFFFFF&\b0} llevaba
+Dialogue: 0,0:00:11.52,0:00:15.32,Cap,,0,0,0,,doce años vacío.
+Dialogue: 0,0:00:15.36,0:00:19.16,Cap,,0,0,0,,Ocho pisos, paredes
+Dialogue: 0,0:00:19.20,0:00:23.00,Cap,,0,0,0,,descascaradas, una reja
+Dialogue: 0,0:00:23.04,0:00:27.75,Cap,,0,0,0,,siempre abierta. La
+Dialogue: 0,0:00:27.79,0:00:31.92,Cap,,0,0,0,,primera vez, solo
+Dialogue: 0,0:00:31.96,0:00:36.09,Cap,,0,0,0,,escuchamos pasos. La
+Dialogue: 0,0:00:36.13,0:00:40.26,Cap,,0,0,0,,segunda, una silueta
+Dialogue: 0,0:00:40.30,0:00:44.43,Cap,,0,0,0,,en la ventana.
+Dialogue: 0,0:00:44.47,0:00:48.60,Cap,,0,0,0,,La tercera, una
+Dialogue: 0,0:00:48.64,0:00:52.77,Cap,,0,0,0,,silla recién movida,
+Dialogue: 0,0:00:52.81,0:00:57.47,Cap,,0,0,0,,sin huellas. En
+Dialogue: 0,0:00:57.51,0:01:00.81,Cap,,0,0,0,,la cuarta visita,
+Dialogue: 0,0:01:00.85,0:01:04.16,Cap,,0,0,0,,la silueta del
+Dialogue: 0,0:01:04.20,0:01:07.50,Cap,,0,0,0,,cuarto piso nos
+Dialogue: 0,0:01:07.54,0:01:10.84,Cap,,0,0,0,,saludó. Llevaba la
+Dialogue: 0,0:01:10.88,0:01:14.18,Cap,,0,0,0,,misma {\c&H0000CC&\b1}chamarra{\c&HFFFFFF&\b0} azul
+Dialogue: 0,0:01:14.22,0:01:17.53,Cap,,0,0,0,,de {\c&H0000CC&\b1}Daniel.{\c&HFFFFFF&\b0} Con
+Dialogue: 0,0:01:17.57,0:01:20.87,Cap,,0,0,0,,el mismo parche.
+Dialogue: 0,0:01:20.91,0:01:24.21,Cap,,0,0,0,,Con la cara
+Dialogue: 0,0:01:24.25,0:01:27.55,Cap,,0,0,0,,de {\c&H0000CC&\b1}Daniel.{\c&HFFFFFF&\b0} {\c&H0000CC&\b1}Sonriendo.{\c&HFFFFFF&\b0}
+Dialogue: 0,0:01:28.40,0:01:30.95,Cap,,0,0,0,,Corrimos. Los cuatro
+Dialogue: 0,0:01:30.99,0:01:33.54,Cap,,0,0,0,,salimos. Pero esa
+Dialogue: 0,0:01:33.58,0:01:36.13,Cap,,0,0,0,,noche encontraron a
+Dialogue: 0,0:01:36.17,0:01:38.73,Cap,,0,0,0,,{\c&H0000CC&\b1}Daniel{\c&HFFFFFF&\b0} con tierra
+Dialogue: 0,0:01:38.77,0:01:41.32,Cap,,0,0,0,,en los zapatos
+Dialogue: 0,0:01:41.36,0:01:43.91,Cap,,0,0,0,,y su {\c&H0000CC&\b1}chamarra{\c&HFFFFFF&\b0}
+Dialogue: 0,0:01:43.95,0:01:46.50,Cap,,0,0,0,,mojada. Nunca salió
+Dialogue: 0,0:01:46.55,0:01:49.10,Cap,,0,0,0,,de su cuarto.
+Dialogue: 0,0:01:49.14,0:01:51.69,Cap,,0,0,0,,Nos había estado
+Dialogue: 0,0:01:51.73,0:01:55.18,Cap,,0,0,0,,estudiando. No volvimos.
+Dialogue: 0,0:01:55.22,0:01:57.93,Cap,,0,0,0,,Marcos revisó sus
+Dialogue: 0,0:01:57.97,0:02:00.67,Cap,,0,0,0,,grabaciones. En cada
+Dialogue: 0,0:02:00.71,0:02:03.41,Cap,,0,0,0,,video, en alguna
+Dialogue: 0,0:02:03.45,0:02:06.16,Cap,,0,0,0,,ventana, hay una
+Dialogue: 0,0:02:06.20,0:02:08.90,Cap,,0,0,0,,figura. Siempre uno
+Dialogue: 0,0:02:08.94,0:02:11.64,Cap,,0,0,0,,de nosotros. Siempre
+Dialogue: 0,0:02:11.68,0:02:12.56,Cap,,0,0,0,,{\c&H0000CC&\b1}sonriendo.{\c&HFFFFFF&\b0}
