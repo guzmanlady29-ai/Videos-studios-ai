@@ -8,12 +8,5 @@ projects/*/work/
 # HyperFrames internos
 projects/*/hf/.hyperframes/
 
-# Assets pesados de vendor (se regeneran con setup.sh)
-projects/*/hf/assets/gsap.min.js
-projects/*/hf/assets/InterVariable.woff2
-projects/*/hf/assets/mix.wav
-projects/*/hf/assets/stage.js
-projects/*/hf/assets/stage.css
-projects/*/hf/assets/illustrated.js
-projects/*/hf/assets/studio3d.js
-projects/*/hf/assets/explainer-data.js
+# Assets de vendor (se regeneran con setup.sh)
+projects/*/hf/assets/
